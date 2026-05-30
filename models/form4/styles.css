@@ -1,0 +1,22 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    min-height: 100vh;
+    line-height: 1.5;
+    background: linear-gradient(#fff, rgba(0,255,255,0.25));
+}
+
+main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    border: 2px solid rgb(15, 215, 215);
+}
