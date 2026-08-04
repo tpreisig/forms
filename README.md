@@ -1,19 +1,18 @@
-# Forms 
+# Self-Crafted Forms for FullStack Projects
 
+👆🏼 Forms to tinker around with for fullstack development.
 
-## ❶ Sign in Form ❶
+## Visuals For Form 1
 
-![Screenshot](./assets/form1.png)
+![Screenshot](./assets/m1.png)
 
-## ❷ Sign In Form ❷ 
+## Visuals For Form 2
 
-## ❸ Sign In Form ❸
+![Screenshot](./assets/m2.png)
 
-A modern, animated sign-in form with password authentication and persistent storage using browser localStorage.
+## Visuals For Form 3
 
-## Visuals
-
-![Screenshot](./assets/form3.png)
+![Screenshot](./assets/m3.png)
 
 ## Features
 
@@ -22,3 +21,6 @@ A modern, animated sign-in form with password authentication and persistent stor
 - **Animated background**: Dynamic visual effects with animated background elements.
 - **Responsive design**: Works seamlessly across different screen sizes
 
+## Visuals For Form 4
+
+![Screenshot](./assets/m4.png)
